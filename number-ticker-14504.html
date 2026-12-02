@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>14,504 Fraudulent Identification Items — Scot Scoop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;800&display=swap" rel="stylesheet" />
+</head>
+<body style="margin:0;padding:0;background:#000000;">
+<div class="ss-ticker-card" id="ss-ticker-card">
+  <style>
+    .ss-ticker-card {
+      max-width: 900px;
+      width: 100%;
+      margin: 0 auto;
+      background: #000000 !important;
+      padding: 40px 24px 32px;
+      text-align: center !important;
+      color: #ffffff !important;
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      box-sizing: border-box;
+    }
+    .ss-ticker-card * { box-sizing: border-box; }
+    .ss-ticker-number {
+      font-weight: 800;
+      font-size: clamp(56px, 9vw, 96px);
+      line-height: 1.15;
+      padding-bottom: 6px;
+      color: #3b82f6 !important;
+      font-variant-numeric: tabular-nums;
+    }
+    .ss-ticker-caption {
+      font-weight: 500;
+      font-size: clamp(14px, 2.1vw, 22px);
+      line-height: 1.4;
+      color: #f1f5f9 !important;
+      max-width: none;
+      margin: 6px auto 0 !important;
+    }
+    .ss-ticker-source {
+      margin-top: 20px;
+      font-size: 12px;
+      color: #a1a1aa !important;
+    }
+    .ss-ticker-source a {
+      color: #a1a1aa !important;
+      text-decoration: underline !important;
+      text-underline-offset: 2px;
+    }
+    .ss-ticker-source a:hover { color: #ffffff !important; }
+  </style>
+  <div class="ss-ticker-number" id="ss-ticker-number">0</div>
+  <div class="ss-ticker-caption">fraudulent identification items seized at one cargo hub in Cincinnati</div>
+  <div class="ss-ticker-source">Source: <a href="https://www.cbp.gov/newsroom/local-media-release/14504-fake-id-items-seized-cincinnati-cbp-2020" target="_blank" rel="noopener" style="color: #a1a1aa !important; text-decoration: underline !important;">U.S. Customs and Border Protection</a></div>
+  <script>
+    (function () {
+      var target = 14504, duration = 1000, started = false;
+      var numEl = document.getElementById('ss-ticker-number');
+      var cardEl = document.getElementById('ss-ticker-card');
+      function run() {
+        if (started) return;
+        started = true;
+        var t0 = performance.now();
+        function tick(now) {
+          var p = Math.min((now - t0) / duration, 1);
+          var eased = 1 - Math.pow(1 - p, 3);
+          numEl.textContent = Math.round(target * eased).toLocaleString('en-US');
+          if (p !== 1) requestAnimationFrame(tick);
+          else numEl.textContent = target.toLocaleString('en-US');
+        }
+        requestAnimationFrame(tick);
+      }
+      if ('IntersectionObserver' in window) {
+        var obs = new IntersectionObserver(function (entries) {
+          if (entries[0].isIntersecting) { run(); obs.disconnect(); }
+        }, { threshold: 0.25 });
+        obs.observe(cardEl);
+      } else { run(); }
+    })();
+  </script>
+</div>
+</body>
+</html>

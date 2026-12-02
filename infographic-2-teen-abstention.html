@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teen Substance Abstention &amp; Alcohol Use Trend — Scot Scoop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body style="margin:0;padding:0;background:#000000;">
+<div class="ss-flourish-slider" id="ss-flourish-slider">
+  <style>
+    .ss-flourish-slider {
+      position: relative;
+      max-width: 996px;
+      width: 100%;
+      margin: 0 auto;
+      background: #000000 !important;
+      padding: 8px 48px 12px;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+    .ss-flourish-slider * { box-sizing: border-box; }
+    .ss-slide-viewport {
+      display: grid;
+      grid-template-columns: 1fr;
+      width: 100%;
+      background: #ffffff !important;
+      overflow: hidden;
+      transition: height 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .ss-slide-panel {
+      grid-area: 1 / 1;
+      align-self: start;
+      width: 100%;
+      background: #ffffff !important;
+      line-height: 0;
+      opacity: 1;
+      visibility: visible;
+      transition: opacity 0.18s ease;
+    }
+    .ss-slide-panel.is-hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .ss-slide-panel .flourish-embed {
+      margin: 0 !important;
+      padding: 0 !important;
+      line-height: normal;
+      background: #ffffff !important;
+    }
+    .ss-slide-panel iframe {
+      display: block !important;
+      margin: 0 !important;
+      background: #ffffff !important;
+    }
+    .ss-slide-panel .flourish-credit {
+      display: none !important;
+    }
+    .ss-slider-arrow {
+      position: absolute;
+      top: 46%;
+      transform: translateY(-50%);
+      border: none !important;
+      background: transparent !important;
+      box-shadow: none !important;
+      color: #9ca3af !important;
+      font-size: 42px;
+      font-weight: 300;
+      line-height: 1;
+      padding: 8px 10px;
+      cursor: pointer;
+      z-index: 5;
+      outline: none;
+    }
+    .ss-slider-arrow:hover { color: #3b82f6 !important; }
+    .ss-arrow-prev { left: 4px; }
+    .ss-arrow-next { right: 4px; }
+    .ss-slider-footer {
+      position: relative !important;
+      width: 100% !important;
+      height: 24px !important;
+      margin: 8px 0 0 !important;
+      padding: 0 !important;
+      background: transparent !important;
+    }
+    .ss-slider-dots {
+      position: absolute !important;
+      left: 50% !important;
+      top: 50% !important;
+      transform: translate(-50%, -50%) !important;
+      display: flex !important;
+      justify-content: center !important;
+      align-items: center !important;
+      gap: 9px !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      background: transparent !important;
+    }
+    .ss-slider-dot {
+      display: block !important;
+      width: 8px !important;
+      height: 8px !important;
+      min-width: 8px !important;
+      min-height: 8px !important;
+      font-size: 0 !important;
+      line-height: 0 !important;
+      border-radius: 50% !important;
+      border: none !important;
+      background: rgba(148, 163, 184, 0.5) !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      cursor: pointer !important;
+      outline: none !important;
+      user-select: none !important;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .ss-slider-dot.active {
+      background: #3b82f6 !important;
+      transform: scale(1.2);
+    }
+    .ss-flourish-attr {
+      position: absolute !important;
+      right: 2px !important;
+      top: -3px !important;
+      transform: none !important;
+      font-family: 'Source Sans 3', 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+      font-size: 11px !important;
+      line-height: 1.2 !important;
+      color: #9ca3af !important;
+      text-decoration: none !important;
+      white-space: nowrap !important;
+    }
+    .ss-flourish-attr:hover { color: #d1d5db !important; }
+    @media (max-width: 640px) {
+      .ss-flourish-slider { padding: 6px 30px 10px; }
+      .ss-arrow-prev { left: 0; }
+      .ss-arrow-next { right: 0; }
+      .ss-slider-arrow { font-size: 30px; padding: 4px; }
+    }
+    @media (max-width: 520px) {
+      .ss-slider-footer {
+        height: auto !important;
+        display: flex !important;
+        flex-direction: column-reverse !important;
+        align-items: center !important;
+        gap: 6px !important;
+        margin-top: 6px !important;
+      }
+      .ss-slider-dots,
+      .ss-flourish-attr {
+        position: static !important;
+        transform: none !important;
+      }
+    }
+  </style>
+  <button type="button" class="ss-slider-arrow ss-arrow-prev" id="ss-prev-btn" aria-label="Previous chart">&#8249;</button>
+  <button type="button" class="ss-slider-arrow ss-arrow-next" id="ss-next-btn" aria-label="Next chart">&#8250;</button>
+  <div class="ss-slide-viewport" id="ss-slide-viewport">
+    <div class="ss-slide-panel" id="ss-slide-0">
+      <div class="flourish-embed flourish-chart" data-src="visualisation/31101094"></div>
+    </div>
+    <div class="ss-slide-panel is-hidden" id="ss-slide-1" aria-hidden="true">
+      <div class="flourish-embed flourish-chart" data-src="visualisation/31101129"></div>
+    </div>
+  </div>
+  <script src="https://public.flourish.studio/resources/embed.js"></script>
+  <div class="ss-slider-footer">
+    <div class="ss-slider-dots">
+      <span role="button" tabindex="0" class="ss-slider-dot active" data-slide="0" aria-label="2025 by Grade">&nbsp;</span>
+      <span role="button" tabindex="0" class="ss-slider-dot" data-slide="1" aria-label="1991 to 2025 Trend">&nbsp;</span>
+    </div>
+    <a class="ss-flourish-attr" href="https://flourish.studio/" target="_blank" rel="noopener">Made with Flourish &bull; Create a chart</a>
+  </div>
+  <script>
+    (function () {
+      var idx = 0;
+      var viewport = document.getElementById('ss-slide-viewport');
+      var panels = document.querySelectorAll('#ss-flourish-slider .ss-slide-panel');
+      var dots = document.querySelectorAll('#ss-flourish-slider .ss-slider-dot');
+      function syncHeight() {
+        var active = panels.item(idx);
+        if (!active) return;
+        var iframe = active.querySelector('iframe');
+        var h = iframe ? iframe.getBoundingClientRect().height : active.getBoundingClientRect().height;
+        if (h > 100) { viewport.style.height = Math.ceil(h - 26) + 'px'; }
+      }
+      function show(n) {
+        idx = (n + panels.length) % panels.length;
+        panels.forEach(function (p, i) {
+          var hidden = i !== idx;
+          p.classList.toggle('is-hidden', hidden);
+          p.setAttribute('aria-hidden', hidden ? 'true' : 'false');
+        });
+        dots.forEach(function (d, i) { d.classList.toggle('active', i === idx); });
+        syncHeight();
+      }
+      document.getElementById('ss-prev-btn').addEventListener('click', function () {
+        show(idx === 0 ? 1 : 0);
+      });
+      document.getElementById('ss-next-btn').addEventListener('click', function () {
+        show(idx === 1 ? 0 : 1);
+      });
+      dots.forEach(function (d) {
+        d.addEventListener('click', function () {
+          show(parseInt(d.getAttribute('data-slide'), 10));
+        });
+      });
+      if ('ResizeObserver' in window) {
+        var ro = new ResizeObserver(syncHeight);
+        panels.forEach(function (p) { if (p) ro.observe(p); });
+      }
+      if ('MutationObserver' in window) {
+        var mo = new MutationObserver(syncHeight);
+        panels.forEach(function (p) { if (p) mo.observe(p, { attributes: true, subtree: true, childList: true }); });
+      }
+      window.addEventListener('resize', syncHeight);
+      setTimeout(syncHeight, 400);
+      setTimeout(syncHeight, 1200);
+      setTimeout(syncHeight, 2500);
+    })();
+  </script>
+</div>
+</body>
+</html>
