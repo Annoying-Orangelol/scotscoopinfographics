@@ -185,7 +185,7 @@
         if (!active) return;
         var iframe = active.querySelector('iframe');
         var h = iframe ? iframe.getBoundingClientRect().height : active.getBoundingClientRect().height;
-        if (h > 100) { viewport.style.height = Math.ceil(h - 26) + 'px'; }
+        if (h > 100) { viewport.style.height = Math.ceil(h) + 'px'; }
       }
       function show(n) {
         idx = (n + panels.length) % panels.length;
